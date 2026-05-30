@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff0080,
+        #7928ca,
+        #00e5ff
+    );
+}
+
+.game-container{
+    position:relative;
+    text-align:center;
+}
+
+h1{
+    color:white;
+
+    font-size:72px;
+
+    margin-bottom:15px;
+
+    letter-spacing:5px;
+
+    text-shadow:
+    0 0 15px white,
+    0 0 30px cyan,
+    0 0 40px magenta;
+}
+
+.top-ui{
+    width:768px;
+
+    display:flex;
+    justify-content:space-between;
+
+    margin-bottom:15px;
+}
+
+.ui-box{
+    color:white;
+
+    font-size:22px;
+
+    background:rgba(255,255,255,0.12);
+
+    padding:12px 20px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(8px);
+
+    box-shadow:
+    0 0 15px rgba(255,255,255,0.2);
+}
+
+canvas{
+    background:#08111f;
+
+    border:5px solid white;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 30px rgba(255,255,255,0.5);
+}
+
+.controls{
+    margin-top:15px;
+
+    color:white;
+
+    font-size:20px;
+}
+
+.overlay{
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,0.7);
+
+    border-radius:20px;
+}
+
+.hidden{
+    display:none;
+}
+
+.popup{
+    width:420px;
+
+    background:#111827;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    border:3px solid white;
+
+    box-shadow:
+    0 0 20px cyan,
+    0 0 40px magenta;
+}
+
+.popup h2{
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:15px;
+}
+
+.popup p{
+    color:white;
+
+    font-size:22px;
+
+    margin-bottom:25px;
+}
+
+button{
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+        45deg,
+        #ff0080,
+        #00e5ff
+    );
+
+    transition:0.2s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
